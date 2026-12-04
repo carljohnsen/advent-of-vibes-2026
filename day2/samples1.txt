@@ -1,0 +1,6 @@
+# Part 1 samples taken straight from the problem statement.
+# Format: <program> <expected total distance>
+obbvb 16
+roygbv 11
+vbgyor 30
+vvvvvv 35

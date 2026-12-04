@@ -1,0 +1,12 @@
+Please solve the two problems outlined in part1.txt and part2.txt. Start with
+part 1. You should make your solution in standard python3. You should generate
+sample inputs with expected output based of the samples given in the problem
+texts. You can use these samples for validation. Each solution should be as
+elegant as possible, using as pure python as possible. Once you've finished
+with part 1, you should run the final input against it to verify that it does
+not produce any errors. Once you have the final answer, it should be output to
+`output1.txt`. Then you should do the same, but for part 2. Once you're done
+you should generate a markdown file describing your solution and post wall
+clock running time and memory consumption. You should be containing yourself to
+the current folder; don't read or write to or from other folders. The language
+servers should report clean; no errors and no warnings.
