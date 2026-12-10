@@ -1,0 +1,19 @@
+[project]
+name = "advent-of-vibes-26-day8"
+version = "1.0.0"
+description = "Day 8: Word Pass"
+requires-python = ">=3.12"
+
+[tool.pyright]
+typeCheckingMode = "strict"
+include = ["day08.py", "bench.py", "test_day08.py"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+ignore = ["D", "E501", "ANN", "S", "TRY", "EM", "CPY001", "PTH", "T201", "PLR2004", "PLR0913", "ARG", "COM812", "ISC001"]
+select = ["ALL"]
+
+[tool.pytest.ini_options]
+testpaths = ["test_day08.py"]
