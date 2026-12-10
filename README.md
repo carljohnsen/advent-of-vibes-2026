@@ -25,13 +25,13 @@ These times were _very_ scientifically captured using a manual stopwatch. The
 correct answer. Time to output done contains general model faffing about, the
 model fighting with the language server, report generation, and benchmarking.
 
-| Day   | Time to solution | Time to output done | Pi-bolt stats                       |
-|-------|------------------|---------------------|-------------------------------------|
-| Day 1 | 03:48.62         | 09:40.51            |  ↑39k ↓18k R1.1M CH98.7% 18.4%/262k |
-| Day 2 | 05:27.40         | 08:19.67            |  ↑29k ↓18k R836k CH99.9% 17.6%/262k |
-| Day 3 | 05:33.85         | 14:17.84            |  ↑48k ↓29k R1.5M CH99.9% 23.1%/262k |
-| Day 4 | 06:16.22         | 11:03.51            |  ↑38k ↓24k R1.2M CH99.5% 20.7%/262k |
-| Day 5 | 07:21.08         | 10:09.00            |  ↑42k ↓21k R1.1M CH99.7% 21.8%/262k |
-| Day 6 | 10:08.87         | 25:46.04            | ↑110k ↓52k R3.4M CH99.9% 35.1%/262k |
-| Day 8 | 08:16.75         | 17:28.10            |  ↑59k ↓35k R3.1M CH99.1% 26.7%/262k |
-
+| Day   | Time to solution (part 1) | Time to output done | Pi-bolt stats                       |
+|-------|---------------------------|---------------------|-------------------------------------|
+| Day 1 | 1:03:48.62                | 0:09:40.51          |  ↑39k ↓18k R1.1M CH98.7% 18.4%/262k |
+| Day 2 | 1:05:27.40                | 0:08:19.67          |  ↑29k ↓18k R836k CH99.9% 17.6%/262k |
+| Day 3 | 1:05:33.85                | 0:14:17.84          |  ↑48k ↓29k R1.5M CH99.9% 23.1%/262k |
+| Day 4 | 1:06:16.22                | 0:11:03.51          |  ↑38k ↓24k R1.2M CH99.5% 20.7%/262k |
+| Day 5 | 1:07:21.08                | 0:10:09.00          |  ↑42k ↓21k R1.1M CH99.7% 21.8%/262k |
+| Day 6 | 1:10:08.87                | 0:25:46.04          | ↑110k ↓52k R3.4M CH99.9% 35.1%/262k |
+| Day 8 | 1:08:16.75                | 0:17:28.10          |  ↑59k ↓35k R3.1M CH99.1% 26.7%/262k |
+| Day 9 | 1:01:26.26 (06:19.63)     | 1:37:17.55          | ↑306k ↓173k R10M CH99.8% 34.9%/262k |
