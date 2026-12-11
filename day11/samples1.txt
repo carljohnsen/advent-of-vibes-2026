@@ -1,0 +1,5 @@
+# Part 1 samples, straight from the problem statement.
+#
+# "<item number> <location ID>" for the software in sample.txt: the statement
+# says running it on item number 2026 produces a location ID of 3545.
+2026 3545

@@ -1,0 +1,9 @@
+# Part 2 sample, straight from the problem statement.
+#
+# Every location ID that produces item number 2026 for the software in
+# sample.txt -- "there are exactly 40 location IDs which produce item number
+# 2026".  Any integer that is a location ID may appear on its own line or be
+# separated by whitespace; comments are ignored.
+412, 415, 416, 421, 422, 423, 424, 429, 430, 433, 438, 441, 442, 447,
+448, 449, 450, 455, 456, 459, 460, 463, 464, 469, 470, 471, 472, 477,
+478, 481, 486, 489, 490, 495, 496, 497, 498, 503, 504, 507
