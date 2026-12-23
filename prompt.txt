@@ -9,4 +9,6 @@ not produce any errors. Once you have the final answer, it should be output to
 you should generate a markdown file describing your solution and post wall
 clock running time and memory consumption. You should be containing yourself to
 the current folder; don't read or write to or from other folders. The language
-servers should report clean; no errors and no warnings.
+servers should report clean; no errors and no warnings. Note that some of the
+problems explode in size and/or complexity, so you should bound all shell
+commands with a timeout of 5 minutes.
