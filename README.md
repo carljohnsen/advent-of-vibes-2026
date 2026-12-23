@@ -39,3 +39,10 @@ model fighting with the language server, report generation, and benchmarking.
 | Day 10 | 0:48:33.91                | 1:04:28.91          | ↑39k ↓81k R3.8M CH100.0% 43.2%/262k |
 | Day 11 | 0:10:34.15 (05:44.71)     | 0:35:57.47          | ↑154k ↓68k R3.5M CH99.9% 20.6%/262k |
 | Day 12 | 0:05:14.54                | 0:25:06.74          |  ↑80k ↓52k R1.6M CH99.4% 31.2%/262k |
+
+# Qwen 4
+
+
+| Day    | Time to solution (part 1) | Time to output done | Pi-bolt stats                       |
+|--------|---------------------------|---------------------|-------------------------------------|
+| Day 1  | 0:02:35.53                | 0:03:51.69          | ↑59k ↓15k R743k CH99.8% 3.9%/1.0M |
