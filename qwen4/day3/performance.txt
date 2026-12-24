@@ -1,0 +1,9 @@
+Part 1:
+  Time: 0.003 seconds
+  Memory: 0 KB
+  Result: 349
+
+Part 2:
+  Time: 0.152 seconds
+  Memory: 0 KB
+  Result: 1862
